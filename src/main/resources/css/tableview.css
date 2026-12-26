@@ -1,0 +1,11 @@
+
+.table-row-cell:filled:selected,
+.table-row-cell:filled:focused,
+.table-row-cell:filled:selected:focused {
+    -fx-background-insets: 0;
+}
+
+
+.table-view:focused {
+    -fx-background-color: transparent;
+}
