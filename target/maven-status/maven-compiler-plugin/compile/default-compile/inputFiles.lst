@@ -1,8 +1,9 @@
-C:\MyJournal\src\main\java\controllers\AddEventController.java
-C:\MyJournal\src\main\java\config\JPAUtil.java
-C:\MyJournal\src\main\java\entities\EventEntity.java
-C:\MyJournal\src\main\java\entities\TypeEnum.java
-C:\MyJournal\src\main\java\controllers\MainController.java
-C:\MyJournal\src\main\java\daos\EventDao.java
-C:\MyJournal\src\main\java\app\MyJournalApplication.java
-C:\MyJournal\src\main\java\controllers\JournalController.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/controllers/AddEventController.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/config/GoogleDriveService.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/entities/EventEntity.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/controllers/JournalController.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/controllers/MainController.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/entities/TypeEnum.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/app/MyJournalApplication.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/daos/EventDao.java
+/home/tberdot/workspace/MyJournal_sqlite/src/main/java/config/JPAUtil.java

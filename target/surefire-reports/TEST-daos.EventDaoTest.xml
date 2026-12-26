@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="daos.EventDaoTest" time="3.632" tests="6" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="awt.toolkit" value="sun.awt.X11.XToolkit"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value=""/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/tberdot/workspace/MyJournal_sqlite/target/test-classes:/home/tberdot/workspace/MyJournal_sqlite/target/classes:/home/tberdot/.m2/repository/org/hibernate/hibernate-core/5.6.15.Final/hibernate-core-5.6.15.Final.jar:/home/tberdot/.m2/repository/org/jboss/logging/jboss-logging/3.4.3.Final/jboss-logging-3.4.3.Final.jar:/home/tberdot/.m2/repository/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.jar:/home/tberdot/.m2/repository/antlr/antlr/2.7.7/antlr-2.7.7.jar:/home/tberdot/.m2/repository/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.1.1.Final/jboss-transaction-api_1.2_spec-1.1.1.Final.jar:/home/tberdot/.m2/repository/org/jboss/jandex/2.4.2.Final/jandex-2.4.2.Final.jar:/home/tberdot/.m2/repository/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar:/home/tberdot/.m2/repository/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar:/home/tberdot/.m2/repository/org/hibernate/common/hibernate-commons-annotations/5.1.2.Final/hibernate-commons-annotations-5.1.2.Final.jar:/home/tberdot/.m2/repository/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar:/home/tberdot/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar:/home/tberdot/.m2/repository/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar:/home/tberdot/.m2/repository/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar:/home/tberdot/.m2/repository/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar:/home/tberdot/.m2/repository/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar:/home/tberdot/.m2/repository/javax/persistence/javax.persistence-api/2.2/javax.persistence-api-2.2.jar:/home/tberdot/.m2/repository/org/xerial/sqlite-jdbc/3.46.1.3/sqlite-jdbc-3.46.1.3.jar:/home/tberdot/.m2/repository/com/github/gwenn/sqlite-dialect/0.1.4/sqlite-dialect-0.1.4.jar:/home/tberdot/.m2/repository/com/google/api-client/google-api-client/2.2.0/google-api-client-2.2.0.jar:/home/tberdot/.m2/repository/commons-codec/commons-codec/1.15/commons-codec-1.15.jar:/home/tberdot/.m2/repository/com/google/oauth-client/google-oauth-client/1.34.1/google-oauth-client-1.34.1.jar:/home/tberdot/.m2/repository/com/google/http-client/google-http-client-gson/1.42.3/google-http-client-gson-1.42.3.jar:/home/tberdot/.m2/repository/com/google/code/gson/gson/2.10/gson-2.10.jar:/home/tberdot/.m2/repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar:/home/tberdot/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/home/tberdot/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/tberdot/.m2/repository/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar:/home/tberdot/.m2/repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar:/home/tberdot/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar:/home/tberdot/.m2/repository/com/google/http-client/google-http-client-apache-v2/1.42.3/google-http-client-apache-v2-1.42.3.jar:/home/tberdot/.m2/repository/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/home/tberdot/.m2/repository/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar:/home/tberdot/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/tberdot/.m2/repository/com/google/http-client/google-http-client/1.42.3/google-http-client-1.42.3.jar:/home/tberdot/.m2/repository/io/opencensus/opencensus-api/0.31.1/opencensus-api-0.31.1.jar:/home/tberdot/.m2/repository/io/grpc/grpc-context/1.27.2/grpc-context-1.27.2.jar:/home/tberdot/.m2/repository/io/opencensus/opencensus-contrib-http-util/0.31.1/opencensus-contrib-http-util-0.31.1.jar:/home/tberdot/.m2/repository/com/google/apis/google-api-services-drive/v3-rev20230822-2.0.0/google-api-services-drive-v3-rev20230822-2.0.0.jar:/home/tberdot/.m2/repository/com/google/auth/google-auth-library-oauth2-http/1.19.0/google-auth-library-oauth2-http-1.19.0.jar:/home/tberdot/.m2/repository/com/google/auto/value/auto-value-annotations/1.10.1/auto-value-annotations-1.10.1.jar:/home/tberdot/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/tberdot/.m2/repository/com/google/auth/google-auth-library-credentials/1.19.0/google-auth-library-credentials-1.19.0.jar:/home/tberdot/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar:/home/tberdot/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/tberdot/.m2/repository/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar:/home/tberdot/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/tberdot/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar:/home/tberdot/.m2/repository/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar:/home/tberdot/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:"/>
+    <property name="java.vm.vendor" value="Azul Systems, Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="http://www.azul.com/"/>
+    <property name="user.timezone" value="Europe/Paris"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="os.name" value="Linux"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/amd64"/>
+    <property name="sun.java.command" value="/home/tberdot/workspace/MyJournal_sqlite/target/surefire/surefirebooter-20261226153737540_3.jar /home/tberdot/workspace/MyJournal_sqlite/target/surefire 2026-12-26T15-37-37_395-jvmRun1 surefire-20261226153737540_1tmp surefire_0-20261226153737540_2tmp"/>
+    <property name="surefire.test.class.path" value="/home/tberdot/workspace/MyJournal_sqlite/target/test-classes:/home/tberdot/workspace/MyJournal_sqlite/target/classes:/home/tberdot/.m2/repository/org/hibernate/hibernate-core/5.6.15.Final/hibernate-core-5.6.15.Final.jar:/home/tberdot/.m2/repository/org/jboss/logging/jboss-logging/3.4.3.Final/jboss-logging-3.4.3.Final.jar:/home/tberdot/.m2/repository/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.jar:/home/tberdot/.m2/repository/antlr/antlr/2.7.7/antlr-2.7.7.jar:/home/tberdot/.m2/repository/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.1.1.Final/jboss-transaction-api_1.2_spec-1.1.1.Final.jar:/home/tberdot/.m2/repository/org/jboss/jandex/2.4.2.Final/jandex-2.4.2.Final.jar:/home/tberdot/.m2/repository/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar:/home/tberdot/.m2/repository/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar:/home/tberdot/.m2/repository/org/hibernate/common/hibernate-commons-annotations/5.1.2.Final/hibernate-commons-annotations-5.1.2.Final.jar:/home/tberdot/.m2/repository/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar:/home/tberdot/.m2/repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar:/home/tberdot/.m2/repository/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar:/home/tberdot/.m2/repository/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar:/home/tberdot/.m2/repository/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar:/home/tberdot/.m2/repository/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar:/home/tberdot/.m2/repository/javax/persistence/javax.persistence-api/2.2/javax.persistence-api-2.2.jar:/home/tberdot/.m2/repository/org/xerial/sqlite-jdbc/3.46.1.3/sqlite-jdbc-3.46.1.3.jar:/home/tberdot/.m2/repository/com/github/gwenn/sqlite-dialect/0.1.4/sqlite-dialect-0.1.4.jar:/home/tberdot/.m2/repository/com/google/api-client/google-api-client/2.2.0/google-api-client-2.2.0.jar:/home/tberdot/.m2/repository/commons-codec/commons-codec/1.15/commons-codec-1.15.jar:/home/tberdot/.m2/repository/com/google/oauth-client/google-oauth-client/1.34.1/google-oauth-client-1.34.1.jar:/home/tberdot/.m2/repository/com/google/http-client/google-http-client-gson/1.42.3/google-http-client-gson-1.42.3.jar:/home/tberdot/.m2/repository/com/google/code/gson/gson/2.10/gson-2.10.jar:/home/tberdot/.m2/repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar:/home/tberdot/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/home/tberdot/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/tberdot/.m2/repository/org/checkerframework/checker-qual/3.12.0/checker-qual-3.12.0.jar:/home/tberdot/.m2/repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar:/home/tberdot/.m2/repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar:/home/tberdot/.m2/repository/com/google/http-client/google-http-client-apache-v2/1.42.3/google-http-client-apache-v2-1.42.3.jar:/home/tberdot/.m2/repository/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/home/tberdot/.m2/repository/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar:/home/tberdot/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/tberdot/.m2/repository/com/google/http-client/google-http-client/1.42.3/google-http-client-1.42.3.jar:/home/tberdot/.m2/repository/io/opencensus/opencensus-api/0.31.1/opencensus-api-0.31.1.jar:/home/tberdot/.m2/repository/io/grpc/grpc-context/1.27.2/grpc-context-1.27.2.jar:/home/tberdot/.m2/repository/io/opencensus/opencensus-contrib-http-util/0.31.1/opencensus-contrib-http-util-0.31.1.jar:/home/tberdot/.m2/repository/com/google/apis/google-api-services-drive/v3-rev20230822-2.0.0/google-api-services-drive-v3-rev20230822-2.0.0.jar:/home/tberdot/.m2/repository/com/google/auth/google-auth-library-oauth2-http/1.19.0/google-auth-library-oauth2-http-1.19.0.jar:/home/tberdot/.m2/repository/com/google/auto/value/auto-value-annotations/1.10.1/auto-value-annotations-1.10.1.jar:/home/tberdot/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/tberdot/.m2/repository/com/google/auth/google-auth-library-credentials/1.19.0/google-auth-library-credentials-1.19.0.jar:/home/tberdot/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar:/home/tberdot/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/tberdot/.m2/repository/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar:/home/tberdot/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/tberdot/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar:/home/tberdot/.m2/repository/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar:/home/tberdot/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/tberdot"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre"/>
+    <property name="basedir" value="/home/tberdot/workspace/MyJournal_sqlite"/>
+    <property name="file.separator" value="/"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="jdk.vendor.version" value="Zulu 8.98.0.111-CA-linux64"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.X11GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="/home/tberdot/workspace/MyJournal_sqlite/target/surefire/surefirebooter-20261226153737540_3.jar"/>
+    <property name="sun.boot.class.path" value="/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/resources.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/rt.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/sunrsasign.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/jsse.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/jce.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/charsets.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/jfr.jar:/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/classes"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_512-b09"/>
+    <property name="user.name" value="tberdot"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.6.87.2-microsoft-standard-WSL2"/>
+    <property name="java.endorsed.dirs" value="/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/endorsed"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/tberdot/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="http://www.azul.com/support/"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="1.8.0_512"/>
+    <property name="user.dir" value="/home/tberdot/workspace/MyJournal_sqlite"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.print.PSPrinterJob"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="java.library.path" value="/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Azul Systems, Inc."/>
+    <property name="java.vm.version" value="25.512-b09"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="java.ext.dirs" value="/home/tberdot/.sdkman/candidates/java/8.0.512.0-fx+9-zulu/jre/lib/ext:/usr/java/packages/lib/ext"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="52.0"/>
+  </properties>
+  <testcase name="testUpdateEvent" classname="daos.EventDaoTest" time="2.668">
+    <system-out><![CDATA[Hibernate: 
+    select
+        evententit0_.IDEV as idev1_0_0_,
+        evententit0_.AUTHOR as author2_0_0_,
+        evententit0_.COMMENTEV as commente3_0_0_,
+        evententit0_.DATECREATION as datecrea4_0_0_,
+        evententit0_.EVAL as eval5_0_0_,
+        evententit0_.DATEEV as dateev6_0_0_,
+        evententit0_.TYPEEV as typeev7_0_0_,
+        evententit0_.PLACE as place8_0_0_,
+        evententit0_.TITLE as title9_0_0_ 
+    from
+        EVENT evententit0_ 
+    where
+        evententit0_.IDEV=?
+Hibernate: 
+    update
+        EVENT 
+    set
+        AUTHOR=?,
+        COMMENTEV=?,
+        DATECREATION=?,
+        EVAL=?,
+        DATEEV=?,
+        TYPEEV=?,
+        PLACE=?,
+        TITLE=? 
+    where
+        IDEV=?
+Hibernate: 
+    select
+        evententit0_.IDEV as idev1_0_0_,
+        evententit0_.AUTHOR as author2_0_0_,
+        evententit0_.COMMENTEV as commente3_0_0_,
+        evententit0_.DATECREATION as datecrea4_0_0_,
+        evententit0_.EVAL as eval5_0_0_,
+        evententit0_.DATEEV as dateev6_0_0_,
+        evententit0_.TYPEEV as typeev7_0_0_,
+        evententit0_.PLACE as place8_0_0_,
+        evententit0_.TITLE as title9_0_0_ 
+    from
+        EVENT evententit0_ 
+    where
+        evententit0_.IDEV=?
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 3:37:39 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [name: myJournalPU]
+Dec 26, 2026 3:37:39 PM org.hibernate.Version logVersion
+INFO: HHH000412: Hibernate ORM core version 5.6.15.Final
+Dec 26, 2026 3:37:39 PM org.hibernate.annotations.common.reflection.java.JavaReflectionManager <clinit>
+INFO: HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+Dec 26, 2026 3:37:39 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:39 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 26, 2026 3:37:39 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.sqlite.JDBC] at URL [jdbc:sqlite:/tmp/junit4384436715614419307/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+Dec 26, 2026 3:37:39 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=, password=****}
+Dec 26, 2026 3:37:39 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 26, 2026 3:37:39 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 26, 2026 3:37:39 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PoolState stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:sqlite:/tmp/junit4384436715614419307/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+]]></system-err>
+  </testcase>
+  <testcase name="testFindAll" classname="daos.EventDaoTest" time="0.421">
+    <system-out><![CDATA[Hibernate: 
+    insert 
+    into
+        EVENT
+        (AUTHOR, COMMENTEV, DATECREATION, EVAL, DATEEV, TYPEEV, PLACE, TITLE) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        EVENT
+        (AUTHOR, COMMENTEV, DATECREATION, EVAL, DATEEV, TYPEEV, PLACE, TITLE) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        evententit0_.IDEV as idev1_0_,
+        evententit0_.AUTHOR as author2_0_,
+        evententit0_.COMMENTEV as commente3_0_,
+        evententit0_.DATECREATION as datecrea4_0_,
+        evententit0_.EVAL as eval5_0_,
+        evententit0_.DATEEV as dateev6_0_,
+        evententit0_.TYPEEV as typeev7_0_,
+        evententit0_.PLACE as place8_0_,
+        evententit0_.TITLE as title9_0_ 
+    from
+        EVENT evententit0_ 
+    where
+        evententit0_.TYPEEV=? 
+    order by
+        evententit0_.DATEEV DESC
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 3:37:41 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [name: myJournalPU]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.sqlite.JDBC] at URL [jdbc:sqlite:/tmp/junit8139093846187665761/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=, password=****}
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 26, 2026 3:37:41 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PoolState stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:sqlite:/tmp/junit8139093846187665761/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+]]></system-err>
+  </testcase>
+  <testcase name="testReadExistingMigratedData" classname="daos.EventDaoTest" time="0.115">
+    <system-out><![CDATA[Hibernate: 
+    select
+        evententit0_.IDEV as idev1_0_,
+        evententit0_.AUTHOR as author2_0_,
+        evententit0_.COMMENTEV as commente3_0_,
+        evententit0_.DATECREATION as datecrea4_0_,
+        evententit0_.EVAL as eval5_0_,
+        evententit0_.DATEEV as dateev6_0_,
+        evententit0_.TYPEEV as typeev7_0_,
+        evententit0_.PLACE as place8_0_,
+        evententit0_.TITLE as title9_0_ 
+    from
+        EVENT evententit0_ 
+    where
+        evententit0_.TYPEEV=? 
+    order by
+        evententit0_.DATEEV DESC
+Hibernate: 
+    select
+        evententit0_.IDEV as idev1_0_,
+        evententit0_.AUTHOR as author2_0_,
+        evententit0_.COMMENTEV as commente3_0_,
+        evententit0_.DATECREATION as datecrea4_0_,
+        evententit0_.EVAL as eval5_0_,
+        evententit0_.DATEEV as dateev6_0_,
+        evententit0_.TYPEEV as typeev7_0_,
+        evententit0_.PLACE as place8_0_,
+        evententit0_.TITLE as title9_0_ 
+    from
+        EVENT evententit0_ 
+    where
+        evententit0_.TYPEEV=? 
+    order by
+        evententit0_.DATEEV DESC
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 3:37:41 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [name: myJournalPU]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.sqlite.JDBC] at URL [jdbc:sqlite:/tmp/junit8698937767721657620/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=, password=****}
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 26, 2026 3:37:41 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PoolState stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:sqlite:/tmp/junit8698937767721657620/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+]]></system-err>
+  </testcase>
+  <testcase name="testFindById" classname="daos.EventDaoTest" time="0.113">
+    <system-out><![CDATA[Hibernate: 
+    insert 
+    into
+        EVENT
+        (AUTHOR, COMMENTEV, DATECREATION, EVAL, DATEEV, TYPEEV, PLACE, TITLE) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 3:37:41 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [name: myJournalPU]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.sqlite.JDBC] at URL [jdbc:sqlite:/tmp/junit2613486554568467241/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=, password=****}
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 26, 2026 3:37:41 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Dec 26, 2026 3:37:41 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PoolState stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:sqlite:/tmp/junit2613486554568467241/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+]]></system-err>
+  </testcase>
+  <testcase name="testSaveEvent" classname="daos.EventDaoTest" time="0.11">
+    <system-out><![CDATA[Hibernate: 
+    insert 
+    into
+        EVENT
+        (AUTHOR, COMMENTEV, DATECREATION, EVAL, DATEEV, TYPEEV, PLACE, TITLE) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 3:37:42 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [name: myJournalPU]
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.sqlite.JDBC] at URL [jdbc:sqlite:/tmp/junit8424960091612026970/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=, password=****}
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 26, 2026 3:37:42 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PoolState stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:sqlite:/tmp/junit8424960091612026970/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+]]></system-err>
+  </testcase>
+  <testcase name="testDeleteById" classname="daos.EventDaoTest" time="0.157">
+    <system-out><![CDATA[Hibernate: 
+    insert 
+    into
+        EVENT
+        (AUTHOR, COMMENTEV, DATECREATION, EVAL, DATEEV, TYPEEV, PLACE, TITLE) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    delete 
+    from
+        EVENT 
+    where
+        IDEV=?
+Hibernate: 
+    select
+        evententit0_.IDEV as idev1_0_0_,
+        evententit0_.AUTHOR as author2_0_0_,
+        evententit0_.COMMENTEV as commente3_0_0_,
+        evententit0_.DATECREATION as datecrea4_0_0_,
+        evententit0_.EVAL as eval5_0_0_,
+        evententit0_.DATEEV as dateev6_0_0_,
+        evententit0_.TYPEEV as typeev7_0_0_,
+        evententit0_.PLACE as place8_0_0_,
+        evententit0_.TITLE as title9_0_0_ 
+    from
+        EVENT evententit0_ 
+    where
+        evententit0_.IDEV=?
+]]></system-out>
+    <system-err><![CDATA[Dec 26, 2026 3:37:42 PM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [name: myJournalPU]
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.sqlite.JDBC] at URL [jdbc:sqlite:/tmp/junit3544518904352910186/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=, password=****}
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 26, 2026 3:37:42 PM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.sqlite.hibernate.dialect.SQLiteDialect
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+Dec 26, 2026 3:37:42 PM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PoolState stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:sqlite:/tmp/junit3544518904352910186/myjournal-test.db?date_class=TEXT&date_string_format=yyyy-MM-dd]
+]]></system-err>
+  </testcase>
+</testsuite>

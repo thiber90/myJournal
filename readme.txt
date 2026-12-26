@@ -1,7 +1,6 @@
-- Les propriétés de la bdd sont dans database.properties
-- pour Builder : mvn clean package -D SkipTests -P buildWithoutDB
+- Les propriétés Google Drive (chemin de la clé et fileId) sont dans googledrive.properties (externe au jar)
+- La clé du compte de service est dans le fichier référencé par drive.credentials.path (ex: service-account.json)
+- Les propriétés JPA/SQLite par défaut sont dans database.properties (optionnel lorsque Google Drive est utilisé)
+- pour Builder : mvn clean package -DskipTests -P buildWithoutDB
 - pour exécuter : start "" "C:\Program Files\jdk1.8.0_431\bin\java.exe" -jar myJournal.jar
 - attention ne fonctionne qu'avec java 8, il faut un jdk installé sur la machine et pointer le chemin
-
-la base de donnée est sur Railway
-compte thiber90@gmail.com

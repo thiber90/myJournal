@@ -7,6 +7,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.nio.file.Path;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Properties;
@@ -15,6 +16,18 @@ public class JPAUtil {
 
     private static final String PERSISTENCE_UNIT_NAME = "myJournalPU";
     private static EntityManagerFactory factory;
+    private static Path overrideDbPath;
+
+    public static void setDatabasePath(Path dbPath) {
+        if (factory != null) {
+            closeEntityManagerFactory();
+        }
+        overrideDbPath = dbPath;
+    }
+
+    public static Path getDatabasePath() {
+        return overrideDbPath;
+    }
 
     public static EntityManager getEntityManager() {
         if (factory == null) {
@@ -64,21 +77,33 @@ public class JPAUtil {
                     props.load(is);
                     found = true;
                     System.out.println("Loaded properties from classpath.");
-                } else {
+                } else if (overrideDbPath == null) {
                     throw new IOException("devdatabase.properties file not found in the classpath!");
                 }
             }
         }
+        if (!found && overrideDbPath != null) {
+            props.setProperty("javax.persistence.jdbc.user", "");
+            props.setProperty("javax.persistence.jdbc.password", "");
+            props.setProperty("javax.persistence.jdbc.driver", "org.sqlite.JDBC");
+            props.setProperty("hibernate.dialect", "org.sqlite.hibernate.dialect.SQLiteDialect");
+            props.setProperty("hibernate.hbm2ddl.auto", "none");
+            found = true;
+        }
         if (!found) {
             String message = "jpa.properties file not found!";
             System.err.println(message);
-            throw new RuntimeException(message);   // Let's try the developpement db        try (InputStream is = JPAUtil.class.getResourceAsStream("/config/database.properties")) {
+            throw new RuntimeException(message);
         }
 
 
         Map<String, String> properties = new HashMap<>();
         for (String key : props.stringPropertyNames()) {
             properties.put(key, props.getProperty(key));
+        }
+        if (overrideDbPath != null) {
+            properties.put("javax.persistence.jdbc.url",
+                    "jdbc:sqlite:" + overrideDbPath.toAbsolutePath().toString() + "?date_class=TEXT&date_string_format=yyyy-MM-dd");
         }
 
         return properties;
@@ -87,6 +112,7 @@ public class JPAUtil {
     public static void closeEntityManagerFactory() {
         if (factory != null) {
             factory.close();
+            factory = null;
         }
     }
 }

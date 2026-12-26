@@ -7,10 +7,6 @@
     <persistence-unit name="myJournalPU" transaction-type="RESOURCE_LOCAL">
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
         <properties>
-            <property name="javax.persistence.jdbc.url" value="jdbc:oracle:thin:@gmadnov01-db.groupemutuel.ch:33251/GMS_NOVA_D.GROUPEMUTUEL.CH"/>
-            <property name="javax.persistence.jdbc.user" value="berdott"/>
-            <property name="javax.persistence.jdbc.password" value="Tuelmu2024?1"/>
-            <property name="javax.persistence.jdbc.driver" value="oracle.jdbc.driver.OracleDriver"/>
             <property name="hibernate.show_sql" value="true"/>
             <property name="hibernate.format_sql" value="true"/>
             <property name="hibernate.hbm2ddl.auto" value="none"/>

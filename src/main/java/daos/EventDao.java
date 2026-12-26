@@ -49,11 +49,7 @@ public class EventDao {
     }
 
     public EventEntity findById(Long id) {
-        EntityManager emi = getEntityManager();        try {
-            return em.find(EventEntity.class, id);
-        } finally {
-            em.close();
-        }
+        return getEntityManager().find(EventEntity.class, id);
     }
 
     public List<EventEntity> findAllByType(TypeEnum type) {
